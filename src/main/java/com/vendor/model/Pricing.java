@@ -48,7 +48,6 @@ public class Pricing {
         return cost;
     }
 
-
     public static double calculatePrice(List<Flavor> flavors, DrinkSize size) {
         double price = BASE_PRICE_MEDIUM;
 

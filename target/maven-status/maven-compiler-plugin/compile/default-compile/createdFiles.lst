@@ -1,0 +1,12 @@
+com\vendor\model\Flavor.class
+com\vendor\Main.class
+com\vendor\model\Drink.class
+com\vendor\model\Pricing$1.class
+com\vendor\Vendor.class
+com\vendor\model\Ingredient.class
+com\vendor\model\Recipe.class
+com\vendor\model\Inventory$1.class
+com\vendor\model\Inventory.class
+com\vendor\model\Pricing.class
+com\vendor\model\Sale.class
+com\vendor\model\DrinkSize.class
